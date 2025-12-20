@@ -1,0 +1,6 @@
+# How to write a good `pull` request
+- Concisely explain the purpose of the pull request in the title.
+- You want the reviewers to know the thought process behind code changes and the options you have considered. It also helps to embed screenshots, GIFs, or even videos of your application so reviewers can anticipate what the code change in the pull request looks like. Some developers even have *preconfigured templates or checklists* on their repositories to ensure all pull requests contain just the relevant information.
+- Having self-explanatory commit messages and comments in the code makes reviewers’ jobs much easier.
+- One feature of GitHub pull requests on the web interface is the ability to add *discussion comments* to any single line of code or chunk of code. This allows separation of concerns over multiple discussions.
+- Reduce the size of pull requests and respond to reviews quickly. Splitting big features into smaller parts is *the best way to speed up review time*. Not only does it result in less wasted work if the pull request gets rejected, but it will be easier to merge and review more thoroughly.

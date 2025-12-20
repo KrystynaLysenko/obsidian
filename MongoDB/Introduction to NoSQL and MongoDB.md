@@ -8,7 +8,11 @@
 	- Redis
 	- DynamoDB
 - *document* (document-oriented or  document store) - JSON, BSON, XML, YAMAL. Is an extension of *key-value* type, is very flexible and evolve to fit application needs (*MongoDB* is a document-based database).
+<<<<<<< HEAD
+- *graph* - stores individual nodes, much simpler to set ap and manages than relational databases. Used for recommendations engines.
+=======
 - *graph* - stores individual nodes, much simpler to set up and manages than relational databases. Used for recommendations engines.
+>>>>>>> 21bbcf2b900d27396aa1aeb13f906713c778f2bc
 - *column oriented* - similar to relational dbs., but uses columns instead of rows.
 
 ## MongoDB
