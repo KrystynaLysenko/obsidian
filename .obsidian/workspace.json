@@ -11,10 +11,14 @@
             "id": "e2a8d4538610eb77",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "MongoDB/Insert and Find Documents.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "Insert and Find Documents"
             }
           }
         ]
@@ -159,8 +163,12 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "230051dff3343bd5",
+  "active": "e2a8d4538610eb77",
   "lastOpenFiles": [
+    "MongoDB/Indexes.md",
+    "MongoDB/Facets.md",
+    "MongoDB/Atlas Search.md",
+    "MongoDB/Aggregation.md",
     "Untitled.base",
     "2025-12-19.md",
     "Untitled.canvas",
@@ -168,7 +176,6 @@
     "MongoDB/Introduction to NoSQL and MongoDB.md",
     "MongoDB/MongoDB base.base",
     "Images/Pasted image 20250112164314.png",
-    "MongoDB/Aggregation.md",
     "Images/Pasted image 20250117153117.png",
     "Untitled.md",
     "MongoDB/MongoDB Database Tools.md",
@@ -178,9 +185,6 @@
     "Trainings/IT Operational Processes Basic Training/Problem Management (PRM,PRB).md",
     "Trainings/IT Operational Processes Basic Training/Document Management.md",
     "Trainings/IT Operational Processes Basic Training/Change Management.md",
-    "MongoDB/Indexes.md",
-    "MongoDB/Facets.md",
-    "MongoDB/Atlas Search.md",
     "Java/Pathway.md",
     "Java/Fundamentals.md",
     "Java",

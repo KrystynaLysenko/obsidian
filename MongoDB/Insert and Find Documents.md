@@ -1,4 +1,4 @@
-{# Insert
+# Insert
  There 2 methods to *insert documents* into db:
  1. `insertOne()` - inserts a single document into our db. We append it to `db.` and the name of the collection we want to insert into:
 ```
