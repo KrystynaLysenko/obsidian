@@ -8,6 +8,7 @@ Some of the common data types are:
 - `TEXT`, a text string
 - `DATE`, the date formatted as YYYY-MM-DD
 - `REAL`, a decimal value
+- `bigserial`: auto-increments when a row is added to the database (good for `id`s, *specific* for PostgreSQL) 
 
 ### Comments
 - Single-line comments must start with `--`.

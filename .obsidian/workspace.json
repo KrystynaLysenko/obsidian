@@ -1,0 +1,370 @@
+{
+  "main": {
+    "id": "c8c858884bae6cd5",
+    "type": "split",
+    "children": [
+      {
+        "id": "a537e06db479eb99",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "b2fa574fc617b890",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "DevOps Academy/Python for DevOps.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Python for DevOps"
+            }
+          },
+          {
+            "id": "efa663a14f662304",
+            "type": "leaf",
+            "state": {
+              "type": "image",
+              "state": {
+                "file": "Images/ART_1870_Data_Modeling_Models-A-v4.webp"
+              },
+              "icon": "lucide-image",
+              "title": "ART_1870_Data_Modeling_Models-A-v4"
+            }
+          },
+          {
+            "id": "f7c4ca03ee15d02a",
+            "type": "leaf",
+            "state": {
+              "type": "image",
+              "state": {
+                "file": "Images/Pasted image 20241221114135.png"
+              },
+              "icon": "lucide-image",
+              "title": "Pasted image 20241221114135"
+            }
+          },
+          {
+            "id": "7df3dfa4f2354b62",
+            "type": "leaf",
+            "state": {
+              "type": "image",
+              "state": {
+                "file": "Images/Pasted image 20240808111652.png"
+              },
+              "icon": "lucide-image",
+              "title": "Pasted image 20240808111652"
+            }
+          },
+          {
+            "id": "fc379d999d2df919",
+            "type": "leaf",
+            "state": {
+              "type": "image",
+              "state": {
+                "file": "Images/Pasted image 20241221114135.png"
+              },
+              "icon": "lucide-image",
+              "title": "Pasted image 20241221114135"
+            }
+          },
+          {
+            "id": "4be54dc5a012887c",
+            "type": "leaf",
+            "state": {
+              "type": "image",
+              "state": {
+                "file": "Images/Pasted image 20240731211215.png"
+              },
+              "icon": "lucide-image",
+              "title": "Pasted image 20240731211215"
+            }
+          },
+          {
+            "id": "f3f63535a5a2b054",
+            "type": "leaf",
+            "state": {
+              "type": "image",
+              "state": {
+                "file": "Images/left-join.webp"
+              },
+              "icon": "lucide-image",
+              "title": "left-join"
+            }
+          },
+          {
+            "id": "9ab791758a3c1405",
+            "type": "leaf",
+            "state": {
+              "type": "image",
+              "state": {
+                "file": "Images/Pasted image 20241221114135.png"
+              },
+              "icon": "lucide-image",
+              "title": "Pasted image 20241221114135"
+            }
+          },
+          {
+            "id": "c9c9ed5209e37edf",
+            "type": "leaf",
+            "state": {
+              "type": "image",
+              "state": {
+                "file": "Images/Pasted image 20240808111652.png"
+              },
+              "icon": "lucide-image",
+              "title": "Pasted image 20240808111652"
+            }
+          },
+          {
+            "id": "3b0255315089d567",
+            "type": "leaf",
+            "state": {
+              "type": "image",
+              "state": {
+                "file": "Images/Pasted image 20240731211215.png"
+              },
+              "icon": "lucide-image",
+              "title": "Pasted image 20240731211215"
+            }
+          },
+          {
+            "id": "e7a8c40ac585728d",
+            "type": "leaf",
+            "state": {
+              "type": "image",
+              "state": {
+                "file": "Images/Pasted image 20240731211141.png"
+              },
+              "icon": "lucide-image",
+              "title": "Pasted image 20240731211141"
+            }
+          },
+          {
+            "id": "6c45b6e470b00298",
+            "type": "leaf",
+            "state": {
+              "type": "image",
+              "state": {
+                "file": "Images/ART_1855_Intro_to_MongoDB_Article_Document_vs_Relational_Database-text-added.svg"
+              },
+              "icon": "lucide-image",
+              "title": "ART_1855_Intro_to_MongoDB_Article_Document_vs_Relational_Database-text-added"
+            }
+          },
+          {
+            "id": "71dde6b16b2cb954",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Databases/SQL/Aggregate Functions.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Aggregate Functions"
+            }
+          }
+        ],
+        "currentTab": 11
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "9d32ce40d6efc538",
+    "type": "split",
+    "children": [
+      {
+        "id": "9b6e86be478ca48e",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "041f33d1d189521e",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "a014386cc5cbc25d",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "1b9a95d45904f2a1",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 200
+  },
+  "right": {
+    "id": "a1587a7bd05c3568",
+    "type": "split",
+    "children": [
+      {
+        "id": "365a5c4659e6dd88",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "20e350b1ce0bd8cf",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "DevOps Academy/Python for DevOps.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": false
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Python for DevOps"
+            }
+          },
+          {
+            "id": "07222c34d5278887",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "DevOps Academy/Python for DevOps.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Python for DevOps"
+            }
+          },
+          {
+            "id": "e2bb992b23168cb9",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "290d4dbe93e2873b",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "DevOps Academy/Python for DevOps.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Python for DevOps"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 200,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "bases:Create new base": false,
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "audio-recorder:Start/stop recording": false
+    }
+  },
+  "active": "041f33d1d189521e",
+  "lastOpenFiles": [
+    "My study list.md",
+    "Images/ART_1870_Data_Modeling_Models-A-v4.webp",
+    "Images/ART_1855_Intro_to_MongoDB_Article_Document_vs_Relational_Database-text-added.svg",
+    "Images/Pasted image 20240731210727.png",
+    "Images/Pasted image 20240731211141.png",
+    "Images/Pasted image 20240731211215.png",
+    "Images/Pasted image 20240808111652.png",
+    "Images/Pasted image 20241221114135.png",
+    "Untitled.md",
+    "Images/left-join.webp",
+    "Images/inner-join.webp",
+    "Images/cs_tree_varietals.svg",
+    "Linux/Linux Command line/File Modes.md",
+    "Docker.md",
+    "SQL/Aggregate Functions.md",
+    "SQL/Multiple Tables.md",
+    "SQL/PostgreSQL.md",
+    "SQL/SQL commands and statements.md",
+    "SQL/SQL Introduction.md",
+    "A Study Plan July-August 2024.md",
+    "ansible.md",
+    "Python/Interview preparation/Trees.md",
+    "Python/Interview preparation/Queues and Stacks.md",
+    "Python/Interview preparation/Linear Data Structures.md",
+    "Python/Interview preparation/Nodes.md",
+    "Python/Interview preparation/Hash Maps.md",
+    "Python/Intermediate Python 3/Unit Testing.md",
+    "Python/Intermediate Python 3/Specialized Collections.md",
+    "Python/Intermediate Python 3/Resource Management.md",
+    "Python/Intermediate Python 3/Python Gotchas.md",
+    "Python/Intermediate Python 3/Object Oriented Programming.md",
+    "Python/Intermediate Python 3/Namespaces and scope.md",
+    "Python/Intermediate Python 3/Map function.md",
+    "Python/Intermediate Python 3/Iterables & Iterators.md",
+    "Python/Intermediate Python 3/Generators.md",
+    "Data Viz and Analysis",
+    "Python/Advanced Python 3",
+    "Math/Basic Math",
+    "Essential Math for Data Science -- Thomas Nield -- 1",
+    "Python for Data Analysis_ Data Wrangling with pandas 1",
+    "Python for Data Analysis_ Data Wrangling with pandas",
+    "Images/git-cheat-sheet-education.pdf",
+    "Python/Basics",
+    "Python/Intermediate Python 3",
+    "Databases/NoSQL",
+    "Untitled 1.canvas",
+    "Untitled.canvas"
+  ]
+}

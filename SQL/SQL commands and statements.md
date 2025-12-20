@@ -91,6 +91,9 @@ WHERE twitter_handle IS NULL;
 3. `WHERE` is a clause that lets you select the rows you want to delete. Here we want to delete all the rows that have `NULL` as a `twitter_handle`.
 4. `IS NULL` is a condition in SQL, that returns *true* if the value is `NULL`, and *false* otherwise.
 
+
+#### `CREATE DATABASE` - creates a new database outside on an existing one
+
 ## Queries
 Queries allow us to communicate with the database by asking questions and returning a result set with data relevant to the question.
 

@@ -1,0 +1,12 @@
+{
+  "accentColor": "#5cc7f5",
+  "theme": "system",
+  "cssTheme": "Blue Topaz",
+  "showViewHeader": false,
+  "nativeMenus": false,
+  "baseFontSize": 12,
+  "textFontFamily": "",
+  "interfaceFontFamily": "Arial,Cambria Math",
+  "baseFontSizeAction": true,
+  "showRibbon": false
+}
