@@ -20,7 +20,11 @@ To *switch* to a database we want to work with:
 To see the selected database:
 - `db`
 
+<<<<<<< HEAD
 *Persistency* in terms of databases is the ability to store data that is stable and enduring.
+=======
+*Persistence* in terms of databases is the ability to store data that is stable and enduring.
+>>>>>>> 21bbcf2b900d27396aa1aeb13f906713c778f2bc
 The 4 essential operations that a *persistent database* must be able to perform are: *create* new data entries, *read*, *update* and *delete* existing entries (*CRUD*).
 
 ### READ

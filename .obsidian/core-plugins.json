@@ -7,8 +7,12 @@
   "canvas": true,
   "outgoing-link": true,
   "tag-pane": true,
+<<<<<<< HEAD
   "footnotes": false,
   "properties": true,
+=======
+  "properties": false,
+>>>>>>> 21bbcf2b900d27396aa1aeb13f906713c778f2bc
   "page-preview": true,
   "daily-notes": true,
   "templates": true,
@@ -27,7 +31,14 @@
   "workspaces": false,
   "file-recovery": true,
   "publish": false,
+<<<<<<< HEAD
   "sync": true,
   "bases": true,
   "webviewer": false
+=======
+  "sync": false,
+  "webviewer": false,
+  "footnotes": false,
+  "bases": true
+>>>>>>> 21bbcf2b900d27396aa1aeb13f906713c778f2bc
 }

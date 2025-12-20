@@ -11,10 +11,14 @@
             "id": "2c7da2f6a0a1125f",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "MongoDB/Introduction to NoSQL and MongoDB.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "Introduction to NoSQL and MongoDB"
             }
           }
         ]
@@ -177,5 +181,32 @@
     }
   },
   "active": "2c7da2f6a0a1125f",
-  "lastOpenFiles": []
+  "lastOpenFiles": [
+    "MongoDB/Facets.md",
+    "MongoDB/Indexes.md",
+    "MongoDB/Modifying Query Results.md",
+    "MongoDB/Logical Operators.md",
+    "MongoDB/MongoDB base.base",
+    "MongoDB/MongoDB CRUD.md",
+    "MongoDB/MongoDB Database Tools.md",
+    "gitignore.txt",
+    "New Text Document.txt",
+    "MongoDB/Transactions in MongoDB.md",
+    "MongoDB/Self-Managed Server Administration.md",
+    "MongoDB/Replacing, Updating and Deleting Documents.md",
+    "MongoDB/Querying.md",
+    "MongoDB/Insert and Find Documents.md",
+    "MongoDB/Atlas Search.md",
+    "MongoDB/Aggregation.md",
+    "Images/Pasted image 20250118210922.png",
+    "Images/Pasted image 20250118102904.png",
+    "Images/Pasted image 20250118102859.png",
+    "Images/Pasted image 20250118070551.png",
+    "Images/Pasted image 20250118070504.png",
+    "Images/Pasted image 20250117153639.png",
+    "Images/Pasted image 20250117153439.png",
+    "Images/Pasted image 20250117153117.png",
+    "Images/Pasted image 20250115160353.png",
+    "Images/Pasted image 20250115114248.png"
+  ]
 }
